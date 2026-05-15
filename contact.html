@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Likhon Datta</title>
+    <meta name="description" content="Contact and booking page for Likhon Datta.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="Final.css">
+</head>
+<body>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">LD</span>
+                <span class="brand-copy">
+                    <strong>Likhon Datta</strong>
+                    <small>Filmmaker / Editor</small>
+                </span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="films.html">Films</a>
+                <a href="services.html">Services</a>
+                <a class="active" href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="inner-hero reveal">
+                <p class="eyebrow">Contact</p>
+                <h1>Bring the footage, the brief, and the deadline.</h1>
+                <p class="lead">This page turns the old popup form into a proper contact page, which feels much stronger for client trust and multi-page browsing.</p>
+            </section>
+
+            <section class="contact-layout">
+                <article class="glass-panel contact-card reveal">
+                    <p class="eyebrow">Booking Form</p>
+                    <h2>Send a project request</h2>
+                    <form action="https://formspree.io/f/xykpavkz" method="POST" class="contact-form">
+                        <label>
+                            Name
+                            <input type="text" name="name" placeholder="Your name" required>
+                        </label>
+                        <label>
+                            Email
+                            <input type="email" name="email" placeholder="example@mail.com" required>
+                        </label>
+                        <label>
+                            Package
+                            <select name="package">
+                                <option value="Half Hour Video">Half Hour Video</option>
+                                <option value="One Hour Video">One Hour Video</option>
+                                <option value="Two Hour Video">Two Hour Video</option>
+                                <option value="Custom Project">Custom Project</option>
+                            </select>
+                        </label>
+                        <label>
+                            Footage Link
+                            <input type="url" name="file_link" placeholder="https://drive.google.com/...">
+                        </label>
+                        <label>
+                            Project Notes
+                            <textarea name="message" rows="6" placeholder="Tell me about your film, references, deadline, and edit expectations." required></textarea>
+                        </label>
+                        <button class="btn btn-primary" type="submit">Send Request</button>
+                    </form>
+                </article>
+
+                <article class="glass-panel contact-info reveal">
+                    <p class="eyebrow">Direct Channels</p>
+                    <h2>Reach out or follow the work.</h2>
+                    <div class="contact-links">
+                        <a href="https://t.me/@likhon127" target="_blank" rel="noreferrer">
+                            <i class="fa-brands fa-telegram"></i>
+                            <span>Telegram</span>
+                        </a>
+                        <a href="https://www.instagram.com/likhon.datta.127?igsh=MWZyNnFiODZ6ZTNqeA==" target="_blank" rel="noreferrer">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://www.youtube.com/@cine127" target="_blank" rel="noreferrer">
+                            <i class="fa-brands fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                    <p class="lead">For project inquiries, send the footage link, timeline, and editing direction through the form or direct links above.</p>
+                </article>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Ready for direct outreach and project conversion.</p>
+            <div class="footer-links">
+                <a href="services.html">Pricing</a>
+                <a href="films.html">See the Work</a>
+                <a href="about.html">Creative Background</a>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+    <script>
+  const toggleBtn = document.querySelector(".menu-toggle");
+  const header = document.querySelector(".site-header");
+
+  toggleBtn.addEventListener("click", () => {
+    header.classList.toggle("nav-open");
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Likhon Datta</title>
+    <meta name="description" content="Editing services and pricing by Likhon Datta.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="Final.css">
+</head>
+<body>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">LD</span>
+                <span class="brand-copy">
+                    <strong>Likhon Datta</strong>
+                    <small>Filmmaker / Editor</small>
+                </span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="films.html">Films</a>
+                <a class="active" href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="inner-hero reveal">
+                <p class="eyebrow">Services</p>
+                <h1>Editing packages with a cleaner, more professional presentation.</h1>
+                <p class="lead">The original package information is preserved, but now organized into cards, workflow guidance, and a clearer booking path.</p>
+            </section>
+
+            <section class="card-grid triple pricing-grid">
+                <article class="glass-panel pricing-card reveal">
+                    <span class="plan-no">01</span>
+                    <h2>Half Hour Video</h2>
+                    <h3>$100</h3>
+                    <ul>
+                        <li>Up to 30 minutes final runtime</li>
+                        <li>Estimated delivery in 7 days</li>
+                        <li>Rush delivery available for extra charge</li>
+                    </ul>
+                    <a class="btn btn-primary" href="contact.html">Book This Plan</a>
+                </article>
+                <article class="glass-panel pricing-card featured reveal">
+                    <span class="plan-no">02</span>
+                    <h2>One Hour Video</h2>
+                    <h3>$150</h3>
+                    <ul>
+                        <li>Up to 60 minutes final runtime</li>
+                        <li>Estimated delivery in 24 days</li>
+                        <li>Rush delivery available after footage review</li>
+                    </ul>
+                    <a class="btn btn-primary" href="contact.html">Book This Plan</a>
+                </article>
+                <article class="glass-panel pricing-card reveal">
+                    <span class="plan-no">03</span>
+                    <h2>Two Hour Video</h2>
+                    <h3>$300</h3>
+                    <ul>
+                        <li>Up to 120 minutes final runtime</li>
+                        <li>Estimated delivery in 30 days</li>
+                        <li>Rush delivery available for an added fee</li>
+                    </ul>
+                    <a class="btn btn-primary" href="contact.html">Book This Plan</a>
+                </article>
+            </section>
+
+            <section class="content-section">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Workflow</p>
+                    <h2>What clients should send before booking.</h2>
+                </div>
+                <div class="card-grid triple">
+                    <article class="glass-panel info-card reveal">
+                        <i class="fa-solid fa-list-check"></i>
+                        <h3>Edit direction</h3>
+                        <p>Share the desired editing style, references, tone, and any key moments that must stay in the cut.</p>
+                    </article>
+                    <article class="glass-panel info-card reveal">
+                        <i class="fa-solid fa-link"></i>
+                        <h3>Footage delivery</h3>
+                        <p>Send a Google Drive or WeTransfer link so the footage can be reviewed before final scheduling.</p>
+                    </article>
+                    <article class="glass-panel info-card reveal">
+                        <i class="fa-solid fa-stopwatch"></i>
+                        <h3>Timeline agreement</h3>
+                        <p>Confirm delivery expectations early, especially if the project needs a faster turnaround than standard.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="glass-panel policy-panel reveal">
+                <p class="eyebrow">Project note</p>
+                <h2>Please review the timeline and scope before confirming an order.</h2>
+                <p>Turnaround estimates depend on footage complexity, revision needs, and whether the project requires faster delivery than the standard schedule. Final rush pricing is confirmed after reviewing the material.</p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Service details clarified for real client use.</p>
+            <div class="footer-links">
+                <a href="films.html">Portfolio</a>
+                <a href="contact.html">Request a Quote</a>
+                <a href="about.html">About Likhon</a>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+    <script>
+  const toggleBtn = document.querySelector(".menu-toggle");
+  const header = document.querySelector(".site-header");
+
+  toggleBtn.addEventListener("click", () => {
+    header.classList.toggle("nav-open");
+  });
+</script>
+</body>
+</html>
+
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Grid</title>
+
+<link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+<style>
+:root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-soft: #f7f7f7;
+    --border: #e5e7eb;
+    --text: #111827;
+    --muted: #6b7280;
+    --accent: #1f4fd1;
+    --accent-dark: #163ca2;
+    --container: min(1100px, calc(100vw - 40px));
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: auto;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+.ambient,
+.scan-lines,
+.floating-note {
+    display: none;
+}
+
+.site-header,
+main,
+.site-footer {
+    width: var(--container);
+    margin: 0 auto;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border);
+    background: var(--surface-soft);
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.brand-copy strong,
+.brand-copy small {
+    display: block;
+}
+
+.brand-copy strong {
+    font-size: 1rem;
+}
+
+.brand-copy small {
+    color: var(--muted);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.site-nav a {
+    padding: 10px 14px;
+    color: var(--muted);
+    border-radius: 4px;
+}
+
+.site-nav a.active,
+.site-nav a:hover {
+    color: var(--accent);
+    background: var(--surface-soft);
+}
+
+/* TITLE */
+main h1{
+    text-align:center;
+    margin-top:40px;
+    font-size:34px;
+}
+
+main p{
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+}
+
+/* GRID */
+.blog-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:25px;
+    padding:40px 60px;
+}
+
+/* CARD */
+.card{
+    background:#fff;
+    border:1px solid #eee;
+    border-radius:14px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* IMAGE FIX */
+.card img{
+    width:100%;
+    height:180px;        /* 🔥 small fixed height */
+    object-fit:cover;    /* 🔥 no cut problem */
+    display:block;
+}
+
+/* CONTENT */
+.card-content{
+    padding:16px;
+}
+
+.card-content h2{
+    font-size:18px;
+    margin-bottom:8px;
+}
+
+.card-content p{
+    font-size:14px;
+    color:#666;
+    line-height:1.5;
+}
+
+.btn{
+    margin-top:10px;
+    display:inline-block;
+    padding:8px 14px;
+    background:#111;
+    color:#fff;
+    border-radius:6px;
+    font-size:13px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .blog-grid{
+        grid-template-columns:repeat(2, 1fr);
+    }
+}
+
+@media(max-width:600px){
+    .blog-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">LD</span>
+                <span class="brand-copy">
+                    <strong>Likhon Datta</strong>
+                    <small>Filmmaker / Editor</small>
+                </span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav">
+                <a class="active" href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="films.html">Films</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+
+<main>
+    <h1>Our Cinema in the Twenties</h1>
+    <p>Film criticism blog collection</p>
+
+  
+    <div class="blog-grid">
+
+
+
+        <div class="card">
+            <img src="https://i0.wp.com/cineinsights.wordpress.com/wp-content/uploads/2024/04/received_985506113070111.jpeg">
+            <div class="card-content">
+                <h2>Streamlining Design</h2>
+                <p>Modern workflow in design process and UI systems.</p>
+                <a class="btn" href="#">Read</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+            <div class="card-content">
+                <h2>Creative Thinking</h2>
+                <p>How habits improve creativity and focus.</p>
+                <a class="btn" href="#">Read</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+            <div class="card-content">
+                <h2>Future of Web</h2>
+                <p>AI changing development forever.</p>
+                <a class="btn" href="#">Read</a>
+            </div>
+        </div>
+
+
+        <div class="card"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"><div class="card-content"><h2>UI Trends</h2><p>Minimal design trend.</p><a class="btn">Read</a></div></div>
+
+        <div class="card"><img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd"><div class="card-content"><h2>Habit Power</h2><p>Daily routine impact.</p><a class="btn">Read</a></div></div>
+
+        <div class="card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c"><div class="card-content"><h2>AI Future</h2><p>AI in development.</p><a class="btn">Read</a></div></div>
+
+        <div class="card"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216"><div class="card-content"><h2>Design Flow</h2><p>Better UI flow system.</p><a class="btn">Read</a></div></div>
+
+        <div class="card"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c"><div class="card-content"><h2>Team Work</h2><p>Collaboration tips.</p><a class="btn">Read</a></div></div>
+
+        <div class="card"><img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58"><div class="card-content"><h2>Code Life</h2><p>Developer lifestyle.</p><a class="btn">Read</a></div></div>
+
+    </div>
+
+</main>
+
+</body>
+</html>
+-->

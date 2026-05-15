@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Likhon Datta | Cinematic Portfolio</title>
+    <meta name="description" content="Cinematic portfolio for filmmaker and editor Likhon Datta.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="Final.css">
+</head>
+<body>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">LD</span>
+                <span class="brand-copy">
+                    <strong>Likhon Datta</strong>
+                    <small>Filmmaker / Editor</small>
+                </span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav">
+                <!-- Navigation Links ,ekhan theke set kora jai-->
+                <a class="active" href="index.html">Home</a> 
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="films.html">Films</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero page-hero">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow">Cinematic Stories, Thoughtfully Cut</p>
+                    <h1>Building films with atmosphere, rhythm, and emotional precision.</h1>
+                    <p class="lead">Likhon Datta develops fiction and documentary work with a strong visual voice, balancing intimate storytelling with sharp editorial control.</p>
+                    <div class="button-row">
+                        <a class="btn btn-primary" href="films.html">Explore Projects</a>
+                        <a class="btn btn-secondary" href="contact.html">Start a Collaboration</a>
+                    </div>
+                    <div class="hero-stats">
+                        <article class="glass-panel stat-card reveal">
+                            <span>03</span>
+                            <p>major film projects across documentary and fiction</p>
+                        </article>
+                        <article class="glass-panel stat-card reveal">
+                            <span>2021</span>
+                            <p>directorial debut with a feature-length documentary</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="hero-visual reveal">
+                    <div class="glass-panel feature-card">
+                        <p class="eyebrow">Current Work</p>
+                        <h2>July Diaries</h2>
+                        <p>Currently shaping a feature documentary on the July Uprising of Bangladesh with a focus on memory, atmosphere, and lived experience.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-grid">
+                <article class="glass-panel feature-card reveal">
+                    <p class="eyebrow">Approach</p>
+                    <h2>Every frame is treated like a mood cue.</h2>
+                    <p>From pacing and sound rhythm to color atmosphere and transitions, the work is designed to feel immersive rather than merely polished.</p>
+                </article>
+                <article class="glass-panel profile-card reveal">
+                    <div class="profile-photo">
+                        <img src="likhon.jpg" alt="Portrait of Likhon Datta" style="border-radius: 30px;">
+                    </div>
+                    <div class="profile-copy">
+                        <p class="eyebrow">Profile</p>
+                        <h2>Student, director, and editor.</h2>
+                        
+                    </div>
+                </article>
+            </section>
+
+            <section class="content-section">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Highlights</p>
+                    <h2>Selected focus areas across the portfolio.</h2>
+                </div>
+                <div class="card-grid triple">
+                    <article class="glass-panel info-card reveal">
+                        <i class="fa-solid fa-film"></i>
+                        <h3>Directed Work</h3>
+                        <p>Documentary and fiction projects that lean into atmosphere, patience, and strong narrative shape.</p>
+                    </article>
+                    <article class="glass-panel info-card reveal">
+                        <i class="fa-solid fa-scissors"></i>
+                        <h3>Edit Craft</h3>
+                        <p>Long-form editing built around timing, structure, and audience emotion instead of template-driven cuts.</p>
+                    </article>
+                    <article class="glass-panel info-card reveal">
+                        <i class="fa-solid fa-camera-retro"></i>
+                        <h3>Visual Mood</h3>
+                        <p>Bold image treatment, cinematic presentation, and motion design that helps the work feel premium.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Crafted for a cinematic online presence.</p>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/likhon.datta.127?igsh=MWZyNnFiODZ6ZTNqeA==" target="_blank" rel="noreferrer">Instagram</a>
+                <a href="https://www.youtube.com/@cine127" target="_blank" rel="noreferrer">YouTube</a>
+                <a href="https://t.me/@likhon127" target="_blank" rel="noreferrer">Telegram</a>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+    <script>
+  const toggleBtn = document.querySelector(".menu-toggle");
+  const header = document.querySelector(".site-header");
+
+  toggleBtn.addEventListener("click", () => {
+    header.classList.toggle("nav-open");
+  });
+</script>
+</body>
+</html>

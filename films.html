@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Films | Likhon Datta</title>
+    <meta name="description" content="Selected films and current projects by Likhon Datta.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="Final.css">
+</head>
+<body>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">LD</span>
+                <span class="brand-copy">
+                    <strong>Likhon Datta</strong>
+                    <small>Filmmaker / Editor</small>
+                </span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a class="active" href="films.html">Films</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="inner-hero reveal">
+                <p class="eyebrow">Films</p>
+                <h1>Projects that move between documentary truth and fiction intimacy.</h1>
+                <p class="lead">This page organizes key works into a stronger showcase format so visitors can feel the evolution of the portfolio instead of reading a single block of text.</p>
+            </section>
+
+            <section class="featured-project glass-panel reveal">
+                <div class="featured-copy">
+                    <p class="eyebrow">Current Spotlight</p>
+                    <h2>July Diaries</h2>
+                    <p>A feature-length documentary project on the July Uprising of Bangladesh, currently in editing. The film is being shaped around testimony, social memory, and the emotional rhythm of collective resistance.</p>
+                    <div class="tag-row">
+                        <span>Feature Documentary</span>
+                        <span>In Editing</span>
+                        <span>2026</span>
+                    </div>
+                </div>
+                <div class="glass-panel info-card">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <h3>Project Focus</h3>
+                    <p>The film is currently being developed through editorial structure, testimony-driven storytelling, and a restrained visual approach.</p>
+                </div>
+            </section>
+
+            <section class="card-grid triple">
+                <article class="glass-panel project-card reveal">
+                    <p class="eyebrow">2021</p>
+                    <h3>The World of Satyajit Ray</h3>
+                    <p>Feature-length documentary and directorial debut, rooted in film history and cultural tribute.</p>
+                    <button onclick="window.location.href='The World of Satyajit Ray.html'" class="btn" type="button" value="View Project" style="background-color: #007bff; color: #fff;" target="_blank" rel="noopener noreferrer" >View Project</button>
+                </article>
+                <article class="glass-panel project-card reveal">
+                    <p class="eyebrow">2024</p>
+                    <h3>Eighteen to Twenty</h3>
+                    <p>Feature fiction project shot entirely on a smartphone, proving that cinematic ambition can thrive through lean production methods.</p>
+                    <button onclick="window.location.href='Eighteen to Twenty.html'" class="btn" type="button" value="View Project" style="background-color: #007bff; color: #fff;" target="_blank" rel="noopener noreferrer" >View Project</button>
+                </article>
+                <article class="glass-panel project-card reveal">
+                    <p class="eyebrow">2026</p>
+                    <h3>July Diaries</h3>
+                    <p>Feature documentary in post-production with a focus on urgency, history, and real lived experience.</p>
+                    <button onclick="window.location.href='July Diaries.html'" class="btn" type="button" value="View Project" style="background-color: #007bff; color: #fff;" target="_blank" rel="noopener noreferrer" >View Project</button>
+                </article>
+                    <article class="glass-panel project-card reveal">
+                    <p class="eyebrow">2026</p>
+                    <h3>Red July</h3>
+                    <p>Feature documentary in post-production with a focus on urgency, history, and real lived experience.</p>
+                    <button onclick="window.location.href='Red July.html'" class="btn" type="button" value="View Project" style="background-color: #007bff; color: #fff;" target="_blank" rel="noopener noreferrer" >View Project</button>
+                </article>
+            </section>
+
+            <section class="content-section">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">What stands out</p>
+                    <h2>Recurring qualities across the work.</h2>
+                </div>
+                <div class="card-grid triple">
+                    <article class="glass-panel info-card reveal">
+                        <i class="fa-solid fa-timeline"></i>
+                        <h3>Measured pacing</h3>
+                        <p>Sequences are shaped to let tension or reflection build naturally.</p>
+                    </article>
+                    <article class="glass-panel info-card reveal">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <h3>Adaptive production</h3>
+                        <p>Flexible filmmaking methods, including smartphone capture when it serves the story.</p>
+                    </article>
+                    <article class="glass-panel info-card reveal">
+                        <i class="fa-solid fa-wave-square"></i>
+                        <h3>Emotional edit flow</h3>
+                        <p>Strong interest in transitions, sound image relationships, and tonal continuity.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Projects organized with a stronger editorial showcase.</p>
+            <div class="footer-links">
+                <a href="about.html">Background</a>
+                <a href="services.html">Packages</a>
+                <a href="contact.html">Book a Project</a>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+    <script>
+  const toggleBtn = document.querySelector(".menu-toggle");
+  const header = document.querySelector(".site-header");
+
+  toggleBtn.addEventListener("click", () => {
+    header.classList.toggle("nav-open");
+  });
+</script>
+</body>
+</html>

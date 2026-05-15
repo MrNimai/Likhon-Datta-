@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Film Details</title>
+<link rel="stylesheet" href="Final.css">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#fff;
+    color:#111;
+    line-height:1.7;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+/* HERO */
+.hero{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.hero img{
+    width:100%;
+    border-radius:18px;
+    object-fit:cover;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.tag{
+    display:inline-block;
+    padding:6px 12px;
+    border:1px solid #ddd;
+    border-radius:20px;
+    font-size:13px;
+    color:#555;
+    margin-bottom:15px;
+}
+
+.info{
+    margin-top:10px;
+    color:#555;
+}
+
+/* SECTION */
+.section{
+    margin-top:55px;
+}
+
+.section h2{
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.card{
+    border:1px solid #eee;
+    border-radius:14px;
+    padding:18px;
+    background:#fafafa;
+}
+
+/* CAST */
+.cast{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.cast span{
+    padding:8px 12px;
+    border:1px solid #ddd;
+    border-radius:20px;
+    font-size:13px;
+    background:#fff;
+}
+
+/* EXTRA LIST */
+.list{
+    margin:0;
+    padding-left:18px;
+    color:#444;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .hero{
+        grid-template-columns:1fr;
+    }
+    .grid{
+        grid-template-columns:1fr;
+    }
+    h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">LD</span>
+                <span class="brand-copy">
+                    <strong>Likhon Datta</strong>
+                    <small>Filmmaker / Editor</small>
+                </span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="films.html">Films</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+<div class="container">
+
+    <!-- HERO -->
+    <div class="hero">
+
+        <div>
+           
+            <h1>Eighteen to Twenty</h1>
+
+            <p class="info">
+                <b>Release Date:</b>00-00-00<br>
+                <b>Runtime:</b>75 minutes<br>
+                <b>Country:</b> Bangladesh <br>
+                <b>Language:</b> Bangla <br>
+              
+            </p>
+
+            
+        </div>
+        <!--Poster-->
+        <img src="WhatsApp Image 2026-05-14 at 8.31.03 PM (1).jpeg">
+    </div>
+
+    <!-- STORY -->
+    <div class="section">
+        <h2>Storyline</h2>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe perspiciatis vitae modi! Fuga vitae enim porro reiciendis explicabo inventore at cupiditate alias velit consequatur dicta ducimus aperiam, delectus quisquam neque praesentium vero omnis qui autem. Voluptates sunt ipsum blanditiis velit culpa nulla ab ex laborum, minus maiores temporibus aperiam. Veritatis maxime dignissimos molestiae ratione soluta optio modi, fuga hic quis nihil amet ipsum esse, pariatur quod quia atque voluptates quasi itaque quaerat accusamus doloribus. Corrupti possimus consectetur exercitationem nisi vero, rerum dolor eveniet, consequatur voluptas asperiores eos numquam minus voluptates.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit nihil suscipit culpa sapiente, corrupti facilis nisi libero repudiandae architecto reiciendis voluptatem harum veniam beatae ipsum ab iusto totam cupiditate dicta laborum? Consequatur cumque sit incidunt, veritatis fuga reiciendis! Molestias laudantium explicabo totam itaque sapiente asperiores magni, temporibus perspiciatis nesciunt autem deleniti quia expedita perferendis pariatur laborum quo nihil, modi inventore odit! Porro dicta saepe mollitia rerum sunt itaque tempora id aliquid explicabo perferendis, in, exercitationem quam veniam aliquam. Doloremque, molestias. Quam, sunt aliquam sint praesentium incidunt excepturi! Animi, aspernatur iusto?
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odit vel quod eum itaque nisi a ipsam officiis atque rem minima! Voluptates expedita tempora, commodi facilis ducimus, earum nemo impedit reiciendis unde architecto quos officia veritatis incidunt eaque aspernatur inventore? Veritatis dignissimos repellat aut voluptatem, cumque vero aliquid provident nulla magnam quas a facere magni natus accusantium voluptates blanditiis in pariatur sint earum accusamus ut fuga. Voluptatem dolor iste neque nobis odit, atque consequuntur vitae incidunt totam, sapiente velit, laudantium ea eaque perspiciatis. Modi sunt ab maiores est hic quo veniam.
+        </p>
+            
+    </div>
+
+    <!-- FILM CREW -->
+    <div class="section">
+        <h2>Film Credits</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <b>Director</b><br>
+               Likhon Datta
+            </div>
+             <div class="card">
+                <b>Camera</b><br>
+               Aditya chy
+            </div>
+             <div class="card">
+                <b>Sound design</b><br>
+               Suranjan Ahmed, Antu Barua 
+            </div>
+             <div class="card">
+                <b>Production Design</b><br>
+               Nazmus Shakib
+            </div>
+             <div class="card">
+                <b>Subtitles</b><br>
+               Nusrat Fatima Ruhi, Ramisa Anjum
+            </div>
+             <div class="card">
+                <b>Technical Support</b><br>
+               Zubair Ahmed
+            </div>
+             <div class="card">
+                <b>Editor</b><br>
+               Likhon Datta
+            </div>
+            
+
+        </div>
+    </div>
+
+    <!-- CAST -->
+    
+
+    <!-- CHARACTERS -->
+    <div class="section">
+        <h2>Characters</h2>
+        <ul class="list">
+            <li><b>Tapu</b> – A young woman who has just entered the Faculty of Law of Dhaka University.</li>
+            <li><b>Payal</b> – A fourth-year student in the Computer Engineering Department at BRAC University, Farhan was preparing for a job when the growing pile of corpses of his friends and classmates dragged him onto the streets.</li>
+            <li><b>Orpah</b> – A young man working as an assistant in a small trader's shop in Chittagong. He lost one of his legs after being shot by a sniper during the movement.</li>
+             <li><b>Emon</b> – A young man working as an assistant in a small trader's shop in Chittagong. He lost one of his legs after being shot by a sniper during the movement.</li>
+            <li><b>Uncle</b> – A young man working as an assistant in a small trader's shop in Chittagong. He lost one of his legs after being shot by a sniper during the movement.</li>
+            <li><b>Antu Da</b> – A young man working as an assistant in a small trader's shop in Chittagong. He lost one of his legs after being shot by a sniper during the movement.</li> 
+            <li><b>Mr_Nimai</b> – A young man working as an assistant in a small trader's shop in Chittagong. He lost one of his legs after being shot by a sniper during the movement.</li>
+             <li><b>Priyatosh Sarkar</b> – A young man working as an assistant in a small trader's shop in Chittagong. He lost one of his legs after being shot by a sniper during the movement.</li>
+        </ul>
+    </div>
+
+    <!-- WHERE TO WATCH -->
+    <div class="section">
+        <h2>Where to Watch</h2>
+        <div class="card">
+            <a href="https://youtu.be/QOI1bVo5BHs?si=-x7GIze56Z40zNpG">Click here to watch</a>
+        </div>
+    </div>
+
+</div>
+
+ <footer class="site-footer">
+            <p>Crafted for a cinematic online presence.</p>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/likhon.datta.127?igsh=MWZyNnFiODZ6ZTNqeA==" target="_blank" rel="noreferrer">Instagram</a>
+                <a href="https://www.youtube.com/@cine127" target="_blank" rel="noreferrer">YouTube</a>
+                <a href="https://t.me/@likhon127" target="_blank" rel="noreferrer">Telegram</a>
+            </div>
+        </footer>
+        <script src="script.js"></script>
+        <script>
+  const toggleBtn = document.querySelector(".menu-toggle");
+  const header = document.querySelector(".site-header");
+
+  toggleBtn.addEventListener("click", () => {
+    header.classList.toggle("nav-open");
+  });
+</script>
+</body>
+</html>
