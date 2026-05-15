@@ -135,9 +135,7 @@ main,
     background: var(--text);
 }
 
-main {
-    padding: 42px 0 70px;
-}
+
 
 .hero,
 .inner-hero,
@@ -451,11 +449,7 @@ main {
     gap: 16px;
 }
 
-.reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
-}
+
 
 @media (max-width: 980px) {
     .hero,
@@ -734,5 +728,3 @@ main {
     }
 
 }
-
-

@@ -10,12 +10,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="Final.css">
+    <link rel="stylesheet" href="animations.css">
 </head>
 <body>
     <div class="site-shell">
         <header class="site-header">
             <a class="brand" href="index.html">
-                <span class="brand-mark">LD</span>
+                <i class="fa-solid fa-clapperboard" style="color: rgb(0, 0, 0);"></i>
                 <span class="brand-copy">
                     <strong>Likhon Datta</strong>
                     <small>Filmmaker / Editor</small>
@@ -36,44 +37,44 @@
         </header>
 
         <main>
-            <section class="inner-hero reveal">
+            <section class="inner-hero fade-up">
                 <p class="eyebrow">About</p>
-                <h1>A filmmaker shaped by curiosity, history, and human texture.</h1>
-                <p class="lead">Likhon Datta is a student and film enthusiast working across documentary and fiction, with a voice that values sincerity, atmosphere, and cultural memory.</p>
+                <h1 class="hero-title">A filmmaker shaped by curiosity, history, and human texture.</h1>
+                <p class="lead hero-subtitle">Likhon Datta is a student and film enthusiast working across documentary and fiction, with a voice that values sincerity, atmosphere, and cultural memory.</p>
             </section>
 
-            <section class="two-column">
-                <article class="glass-panel image-panel reveal">
+            <section class="two-column fade-section">
+                <article class="glass-panel image-panel fade-up gentle-zoom">
                     <img src="likhon2.jpg" alt="Likhon Datta portrait">
                 </article>
-                <article class="glass-panel text-panel reveal">
+                <article class="glass-panel text-panel fade-up">
                     <p>Likhon's film journey began with <strong>The World of Satyajit Ray</strong> in 2021, a feature-length documentary that marked his directorial debut. Since then, his practice has expanded into fiction and contemporary documentary work, always driven by a need to observe people closely and build emotional continuity through editing.</p>
                     <p>His fiction project <strong>Eighteen to Twenty</strong> was shot entirely on a smartphone in 2024, showing a willingness to work with available tools while keeping storytelling ambition high. The current documentary project, <strong>July Diaries</strong>, focuses on the July Uprising of Bangladesh and remains in the editing phase.</p>
                 </article>
             </section>
 
-            <section class="content-section">
-                <div class="section-heading reveal">
+            <section class="content-section fade-section">
+                <div class="section-heading fade-up">
                     <p class="eyebrow">Timeline</p>
                     <h2>Creative milestones.</h2>
                 </div>
                 <div class="timeline">
-                    <article class="glass-panel timeline-item reveal">
+                    <article class="glass-panel timeline-item fade-up soft-lift">
                         <span>2021</span>
                         <h3>The World of Satyajit Ray</h3>
                         <p>Feature-length documentary and directorial debut.</p>
                     </article>
-                    <article class="glass-panel timeline-item reveal">
+                    <article class="glass-panel timeline-item fade-up soft-lift">
                         <span>2024</span>
                         <h3>Eighteen to Twenty</h3>
                         <p>Feature fiction project shot entirely on a smartphone.</p>
                     </article>
-                    <article class="glass-panel timeline-item reveal">
+                    <article class="glass-panel timeline-item fade-up soft-lift">
                         <span>2026</span>
                         <h3>July Diaries</h3>
                         <p>Feature documentary currently in editing, centered on the July Uprising of Bangladesh.</p>
                     </article>
-                    <article class="glass-panel timeline-item reveal">
+                    <article class="glass-panel timeline-item fade-up soft-lift">
                         <span>2026</span>
                         <h3>Red July</h3>
                         <p>Feature documentary currently in editing, centered on the July Uprising of Bangladesh.</p>
@@ -81,13 +82,13 @@
                 </div>
             </section>
 
-            <section class="card-grid dual">
-                <article class="glass-panel quote-card reveal">
+            <section class="card-grid dual fade-section">
+                <article class="glass-panel quote-card fade-up soft-lift">
                     <p class="eyebrow">Vision</p>
                     <h2>Films should feel lived in, not manufactured.</h2>
                     <p>That means preserving emotional details, trusting silence, and letting the edit breathe when the story needs room.</p>
                 </article>
-                <article class="glass-panel info-card reveal">
+                <article class="glass-panel info-card fade-up soft-lift">
                     <i class="fa-solid fa-clapperboard"></i>
                     <h3>Creative Interests</h3>
                     <p>Fiction films, documentary storytelling, visual rhythm, smartphone filmmaking, and culturally rooted stories with cinematic scale.</p>
@@ -105,15 +106,6 @@
         </footer>
     </div>
     <script src="script.js"></script>
-    <script>
-       
-  const toggleBtn = document.querySelector(".menu-toggle");
-  const header = document.querySelector(".site-header");
-
-  toggleBtn.addEventListener("click", () => {
-    header.classList.toggle("nav-open");
-  });
-</script>
     
 </body>
 </html>

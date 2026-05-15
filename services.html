@@ -10,12 +10,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="Final.css">
+    <link rel="stylesheet" href="animations.css">
 </head>
 <body>
     <div class="site-shell">
         <header class="site-header">
             <a class="brand" href="index.html">
-                <span class="brand-mark">LD</span>
+                <i class="fa-solid fa-clapperboard" style="color: rgb(0, 0, 0);"></i>
                 <span class="brand-copy">
                     <strong>Likhon Datta</strong>
                     <small>Filmmaker / Editor</small>
@@ -36,14 +37,16 @@
         </header>
 
         <main>
-            <section class="inner-hero reveal">
-                <p class="eyebrow">Services</p>
-                <h1>Editing packages with a cleaner, more professional presentation.</h1>
-                <p class="lead">The original package information is preserved, but now organized into cards, workflow guidance, and a clearer booking path.</p>
+            <section class="inner-hero">
+                <div class="hero-text">
+                    <p class="eyebrow hero-subtitle">Services</p>
+                    <h1 class="hero-title">Editing packages with a cleaner, more professional presentation.</h1>
+                    <p class="lead hero-buttons">The original package information is preserved, but now organized into cards, workflow guidance, and a clearer booking path.</p>
+                </div>
             </section>
 
             <section class="card-grid triple pricing-grid">
-                <article class="glass-panel pricing-card reveal">
+                <article class="glass-panel pricing-card soft-lift fade-up">
                     <span class="plan-no">01</span>
                     <h2>Half Hour Video</h2>
                     <h3>$100</h3>
@@ -54,7 +57,7 @@
                     </ul>
                     <a class="btn btn-primary" href="contact.html">Book This Plan</a>
                 </article>
-                <article class="glass-panel pricing-card featured reveal">
+                <article class="glass-panel pricing-card featured soft-lift fade-up">
                     <span class="plan-no">02</span>
                     <h2>One Hour Video</h2>
                     <h3>$150</h3>
@@ -65,7 +68,7 @@
                     </ul>
                     <a class="btn btn-primary" href="contact.html">Book This Plan</a>
                 </article>
-                <article class="glass-panel pricing-card reveal">
+                <article class="glass-panel pricing-card soft-lift fade-up">
                     <span class="plan-no">03</span>
                     <h2>Two Hour Video</h2>
                     <h3>$300</h3>
@@ -79,22 +82,22 @@
             </section>
 
             <section class="content-section">
-                <div class="section-heading reveal">
+                <div class="section-heading fade-up">
                     <p class="eyebrow">Workflow</p>
                     <h2>What clients should send before booking.</h2>
                 </div>
                 <div class="card-grid triple">
-                    <article class="glass-panel info-card reveal">
+                    <article class="glass-panel info-card soft-lift fade-up">
                         <i class="fa-solid fa-list-check"></i>
                         <h3>Edit direction</h3>
                         <p>Share the desired editing style, references, tone, and any key moments that must stay in the cut.</p>
                     </article>
-                    <article class="glass-panel info-card reveal">
+                    <article class="glass-panel info-card soft-lift fade-up">
                         <i class="fa-solid fa-link"></i>
                         <h3>Footage delivery</h3>
                         <p>Send a Google Drive or WeTransfer link so the footage can be reviewed before final scheduling.</p>
                     </article>
-                    <article class="glass-panel info-card reveal">
+                    <article class="glass-panel info-card soft-lift fade-up">
                         <i class="fa-solid fa-stopwatch"></i>
                         <h3>Timeline agreement</h3>
                         <p>Confirm delivery expectations early, especially if the project needs a faster turnaround than standard.</p>
@@ -102,7 +105,7 @@
                 </div>
             </section>
 
-            <section class="glass-panel policy-panel reveal">
+            <section class="glass-panel policy-panel fade-up">
                 <p class="eyebrow">Project note</p>
                 <h2>Please review the timeline and scope before confirming an order.</h2>
                 <p>Turnaround estimates depend on footage complexity, revision needs, and whether the project requires faster delivery than the standard schedule. Final rush pricing is confirmed after reviewing the material.</p>
@@ -119,14 +122,6 @@
         </footer>
     </div>
     <script src="script.js"></script>
-    <script>
-  const toggleBtn = document.querySelector(".menu-toggle");
-  const header = document.querySelector(".site-header");
-
-  toggleBtn.addEventListener("click", () => {
-    header.classList.toggle("nav-open");
-  });
-</script>
 </body>
 </html>
 

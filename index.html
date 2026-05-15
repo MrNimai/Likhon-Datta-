@@ -10,12 +10,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="Final.css">
+    <link rel="stylesheet" href="animations.css">
 </head>
 <body>
     <div class="site-shell">
         <header class="site-header">
             <a class="brand" href="index.html">
-                <span class="brand-mark">LD</span>
+                <i class="fa-solid fa-clapperboard" style="color: rgb(0, 0, 0);"></i>
                 <span class="brand-copy">
                     <strong>Likhon Datta</strong>
                     <small>Filmmaker / Editor</small>
@@ -38,27 +39,27 @@
 
         <main>
             <section class="hero page-hero">
-                <div class="hero-copy reveal">
-                    <p class="eyebrow">Cinematic Stories, Thoughtfully Cut</p>
-                    <h1>Building films with atmosphere, rhythm, and emotional precision.</h1>
-                    <p class="lead">Likhon Datta develops fiction and documentary work with a strong visual voice, balancing intimate storytelling with sharp editorial control.</p>
-                    <div class="button-row">
+                <div class="hero-copy">
+                    <p class="eyebrow fade-up">Cinematic Stories, Thoughtfully Cut</p>
+                    <h1 class="hero-title">Building films with atmosphere, rhythm, and emotional precision.</h1>
+                    <p class="lead hero-subtitle">Likhon Datta develops fiction and documentary work with a strong visual voice, balancing intimate storytelling with sharp editorial control.</p>
+                    <div class="button-row hero-buttons">
                         <a class="btn btn-primary" href="films.html">Explore Projects</a>
                         <a class="btn btn-secondary" href="contact.html">Start a Collaboration</a>
                     </div>
                     <div class="hero-stats">
-                        <article class="glass-panel stat-card reveal">
+                        <article class="glass-panel stat-card fade-up soft-lift">
                             <span>03</span>
-                            <p>major film projects across documentary and fiction</p>
+                            <p>Major film projects across documentary and fiction</p>
                         </article>
-                        <article class="glass-panel stat-card reveal">
+                        <article class="glass-panel stat-card fade-up soft-lift">
                             <span>2021</span>
-                            <p>directorial debut with a feature-length documentary</p>
+                            <p>Director debut with a feature-length documentary</p> 
                         </article>
                     </div>
                 </div>
-                <div class="hero-visual reveal">
-                    <div class="glass-panel feature-card">
+                <div class="hero-visual fade-up gentle-zoom">
+                    <div class="glass-panel feature-card soft-lift">
                         <p class="eyebrow">Current Work</p>
                         <h2>July Diaries</h2>
                         <p>Currently shaping a feature documentary on the July Uprising of Bangladesh with a focus on memory, atmosphere, and lived experience.</p>
@@ -66,14 +67,14 @@
                 </div>
             </section>
 
-            <section class="section-grid">
-                <article class="glass-panel feature-card reveal">
+            <section class="section-grid fade-section">
+                <article class="glass-panel feature-card fade-up soft-lift">
                     <p class="eyebrow">Approach</p>
                     <h2>Every frame is treated like a mood cue.</h2>
                     <p>From pacing and sound rhythm to color atmosphere and transitions, the work is designed to feel immersive rather than merely polished.</p>
                 </article>
-                <article class="glass-panel profile-card reveal">
-                    <div class="profile-photo">
+                <article class="glass-panel profile-card fade-up soft-lift">
+                    <div class="profile-photo gentle-zoom">
                         <img src="likhon.jpg" alt="Portrait of Likhon Datta" style="border-radius: 30px;">
                     </div>
                     <div class="profile-copy">
@@ -84,23 +85,23 @@
                 </article>
             </section>
 
-            <section class="content-section">
-                <div class="section-heading reveal">
+            <section class="content-section fade-section">
+                <div class="section-heading fade-up">
                     <p class="eyebrow">Highlights</p>
                     <h2>Selected focus areas across the portfolio.</h2>
                 </div>
                 <div class="card-grid triple">
-                    <article class="glass-panel info-card reveal">
+                    <article class="glass-panel info-card fade-up soft-lift">
                         <i class="fa-solid fa-film"></i>
                         <h3>Directed Work</h3>
                         <p>Documentary and fiction projects that lean into atmosphere, patience, and strong narrative shape.</p>
                     </article>
-                    <article class="glass-panel info-card reveal">
+                    <article class="glass-panel info-card fade-up soft-lift">
                         <i class="fa-solid fa-scissors"></i>
                         <h3>Edit Craft</h3>
                         <p>Long-form editing built around timing, structure, and audience emotion instead of template-driven cuts.</p>
                     </article>
-                    <article class="glass-panel info-card reveal">
+                    <article class="glass-panel info-card fade-up soft-lift">
                         <i class="fa-solid fa-camera-retro"></i>
                         <h3>Visual Mood</h3>
                         <p>Bold image treatment, cinematic presentation, and motion design that helps the work feel premium.</p>
@@ -119,13 +120,5 @@
         </footer>
     </div>
     <script src="script.js"></script>
-    <script>
-  const toggleBtn = document.querySelector(".menu-toggle");
-  const header = document.querySelector(".site-header");
-
-  toggleBtn.addEventListener("click", () => {
-    header.classList.toggle("nav-open");
-  });
-</script>
 </body>
 </html>
